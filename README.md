@@ -14,13 +14,34 @@ my first git project
 # 4. git commit: 
 # it saves a snapshot of the staged changes in the git repository with a commit message.
 
-# git diff:
+# 5. git diff:
 # it is used to display the differences between your current changes snd the previous version of your files.
+
+# 6. git log:  it is used to display the commit history of a git repository. 
+# it will tell how many changes  you will done.and how many commkits you will done.
+# git log --oneline: it will give oneline description of that commits.
+
+ # 7 git show HEAD: displays detailed information about the latest commit in your git repository, including the changes made in that commmit.
 
 
 -html
 -css
 -javascript
+
+
+<!-- branch : independent line of develop -->
+<!-- it creates a separate lines like login page, navigation bar -->
+
+
+
+
+
+
+
+
+
+
+
 
 
 
