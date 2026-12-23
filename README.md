@@ -1,4 +1,4 @@
-<!--  student portfolio  -->
+ student Developer  portfolio 
 my first git project
 # 1.git init  : it initializes  a new git repository in your project folder. it creates a hidden .git folder to track project history.
 
