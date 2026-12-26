@@ -18,7 +18,7 @@ my first git project
 # it saves a snapshot of the staged changes in the git repository with a commit message.
 
 # 5. git diff:
-# it is used to display the differences between your current changes snd the previous version of your files.
+# it is used to display the differences between your current changes and the previous version of your files.
 
 # 6. git log:  it is used to display the commit history of a git repository. 
 # it will tell how many changes  you will done.and how many commkits you will done.
