@@ -1,1 +1,18 @@
-i am lerning git 
+i am learning git 
+today i learned commands like: 
+git init
+git status
+git add . 
+git commit
+git diff
+git log --oneline
+git diff
+git show HEAD
+
+
+# second day : 
+
+
+
+
+
